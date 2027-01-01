@@ -1,6 +1,6 @@
 module github.com/sullivtr/terraform-provider-graphql/e2e
 
-go 1.17
+go 1.25.0
 
 require (
 	github.com/gruntwork-io/terratest v0.37.6
@@ -23,6 +23,6 @@ require (
 	golang.org/x/crypto v0.0.0-20200622213623-75b288015ac9 // indirect
 	golang.org/x/net v0.0.0-20201110031124-69a78807bb2b // indirect
 	golang.org/x/sys v0.0.0-20200930185726-fdedc70b468f // indirect
-	golang.org/x/text v0.3.3 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/yaml.v3 v3.0.0-20200313102051-9f266ea9e77c // indirect
 )
